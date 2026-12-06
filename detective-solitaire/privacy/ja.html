@@ -1,0 +1,524 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>プライバシーポリシー — 探偵ソリティア</title><style>body{margin:0;background:#fbf8f2;color:#1d1b18;font:16px/1.65 -apple-system,"Segoe UI","Noto Sans KR","Noto Sans JP",sans-serif}
+main{max-width:860px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:28px;margin:8px 0 4px}h2{font-size:21px;margin:36px 0 8px;border-top:1px solid #e4ddd0;padding-top:20px}h3{font-size:17px;margin:24px 0 6px}
+table{border-collapse:collapse;width:100%;margin:10px 0;font-size:14px;display:block;overflow-x:auto}th,td{border:1px solid #e0d8ca;padding:6px 8px;text-align:left;vertical-align:top}th{background:#f2ece1}
+blockquote{margin:12px 0;padding:8px 16px;background:#f2ece1;border-left:4px solid #c9a24a}a{color:#1d5fa8}nav{font-size:14px;margin-bottom:8px}hr{border:0;border-top:1px solid #e4ddd0}</style></head>
+<body><main><nav><a href="../privacy/ko.html">한국어</a> · <a href="../privacy/en.html">English</a> · <b>日本語</b></nav>
+<h1>プライバシーポリシー</h1>
+<p><strong>探偵ソリティア：世界の事件手帳</strong>（Detective Solitaire: World Case Files）</p>
+<p>Google Play アプリ：com.twotwofam.mystery ・ Google Play デベロッパー：<strong>22FAM</strong></p>
+<p>施行日：2026年11月4日</p>
+<hr>
+<p>마이브（マイブ、以下「22FAM Studio」または「当社」）は、モバイルゲーム <strong>「探偵ソリティア：世界の事件手帳」</strong>（以下「本ゲーム」）をご利用になる方（以下「ユーザー」）の個人情報を大切に取り扱い、各国・地域の個人情報保護に関する法令を守ります。</p>
+<p>本ポリシーでは、次のことをお知らせします。</p>
+<ul>
+<li>本ゲームがどのような情報を、何のために取り扱うか</li>
+<li>どのくらいの期間保管するか</li>
+<li>誰に取り扱いを委託するか</li>
+<li>ユーザーにどのような権利があるか</li>
+</ul>
+<blockquote>
+<p><strong>概要</strong></p>
+<ul>
+<li>会員登録は不要です。初めて起動したときに、ユーザーを区別するための <strong>匿名ユーザーID</strong> が自動で作成されます。希望すれば <strong>Googleアカウントを連携</strong> できます。</li>
+<li>ゲームの進行状況（ゴールド、アイテム、事件の進行、設定、ニックネームなど）は <strong>ユーザーの端末</strong> に保存されます。クラウド保存を使う場合は、<strong>ユーザーご本人のGoogle Play ゲームズの保存領域</strong> にも保存されます。当社が独自のゲームサーバーで進行状況を保管することはありません。</li>
+<li>氏名、電話番号、住所、生年月日などはお尋ねしません。</li>
+<li>当社は個人情報を販売しません。</li>
+<li>いつでも <strong>設定 → ［管理］ → ［アカウント削除］</strong> からアカウントを削除できます。</li>
+</ul>
+</blockquote>
+<hr>
+<h2>1. 取り扱う個人情報の項目と取得方法</h2>
+<h3>1-1. ユーザーの識別（Google Firebase Authentication）</h3>
+<table>
+<thead>
+<tr>
+<th>区分</th>
+<th>項目</th>
+<th>取得の時期・方法</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>必須</td>
+<td>匿名ユーザーID（Firebase UID）</td>
+<td>本ゲームを初めて起動したときに自動で作成</td>
+</tr>
+<tr>
+<td>任意</td>
+<td>連携したGoogleアカウントのメールアドレス、名前（表示名）、プロフィール写真のURL、Googleアカウントの識別子</td>
+<td><strong>設定 → ［管理］ → ［Googleアカウントを連携］</strong> を押した場合</td>
+</tr>
+<tr>
+<td>自動</td>
+<td>認証の過程でGoogleが取り扱う端末・接続情報（IPアドレス、アプリ情報など）</td>
+<td>認証のリクエスト時にGoogle Firebaseが取り扱う</td>
+</tr>
+</tbody></table>
+<h3>1-2. クラウド保存（Google Play ゲームサービス）</h3>
+<table>
+<thead>
+<tr>
+<th>区分</th>
+<th>項目</th>
+<th>取得の時期・方法</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>任意</td>
+<td>Google Play ゲームズのプロフィール（プレイヤーID、ゲーマー名）</td>
+<td>Play ゲームズにログインした場合</td>
+</tr>
+<tr>
+<td>任意</td>
+<td>ゲームの保存データ（進行状況、通貨・アイテム、設定、ニックネーム、保存日時）</td>
+<td>クラウド保存を使う場合。アプリがバックグラウンドに移ったとき、一定間隔ごと、または［今すぐ保存］を押したときに、ユーザーのPlay ゲームズの保存領域へアップロード</td>
+</tr>
+</tbody></table>
+<h3>1-3. ゲームリソースのダウンロード（CDN）</h3>
+<table>
+<thead>
+<tr>
+<th>区分</th>
+<th>項目</th>
+<th>取得の時期・方法</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>自動</td>
+<td>IPアドレス、リクエスト日時、端末・アプリ情報（User-Agent）</td>
+<td>初回起動時やアップデート時に、イラスト・サウンドのファイルをGoogle Cloud Storageからダウンロードする際、サーバーへの接続記録として取り扱われる</td>
+</tr>
+</tbody></table>
+<h3>1-4. お問い合わせ（メール）</h3>
+<table>
+<thead>
+<tr>
+<th>区分</th>
+<th>項目</th>
+<th>取得の時期・方法</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>任意</td>
+<td>メールアドレス、お問い合わせ内容、ユーザーが添付したファイル（スクリーンショットなど）</td>
+<td><strong>設定 → ［お問い合わせ］</strong> からメールを送信したとき</td>
+</tr>
+<tr>
+<td>任意</td>
+<td>ゲームのニックネーム、ユーザーID、端末情報（端末・OS・ブラウザエンジンの情報）、アプリのバージョン</td>
+<td>［お問い合わせ］を押すとメール本文に自動で記入される。送信前にユーザーが確認・削除できる</td>
+</tr>
+</tbody></table>
+<h3>1-5. 広告</h3>
+<table>
+<thead>
+<tr>
+<th>区分</th>
+<th>項目</th>
+<th>取得の時期・方法</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>自動</td>
+<td>広告ID（Android 広告ID）、IPアドレス、端末・OS情報、ゲーム内の広告の表示・クリック・視聴の記録、おおよその位置情報（IPアドレスに基づく）</td>
+<td>ゲーム内で広告（リワード広告、インタースティシャル広告など）を表示する際に、広告SDK（Google AdMob）が取得</td>
+</tr>
+</tbody></table>
+<h3>1-6. アプリ内課金</h3>
+<table>
+<thead>
+<tr>
+<th>区分</th>
+<th>項目</th>
+<th>取得の時期・方法</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>自動</td>
+<td>注文番号、購入した商品、購入日時、決済の状態、購入トークン、価格・通貨・ストアの国</td>
+<td>Google Playで商品を購入したとき</td>
+</tr>
+<tr>
+<td>自動</td>
+<td>ユーザーID（購入の確認に使う識別子）、端末・OS・アプリのバージョン、IPアドレス</td>
+<td>購入の確認・復元のために購入管理サービス（RevenueCat）と通信するとき</td>
+</tr>
+</tbody></table>
+<p>カード番号などの決済情報は <strong>Google Playが直接取り扱い</strong>、当社が受け取ることはありません。</p>
+<h3>1-7. 端末にのみ保存される情報（当社には送信されません）</h3>
+<ul>
+<li>ゲームの進行データ（ゴールド、アイテム、レベル、連勝、事件・ステージの記録、購入履歴）、ニックネーム、サウンド・言語の設定</li>
+<li>アプリ専用の保存領域（<code>save_data.json</code>）とアプリ内部のストレージ（localStorage）に保存</li>
+<li>Firebaseを利用できない環境では、端末内で作成したランダムな識別子</li>
+</ul>
+<p>これらの情報は当社のサーバーには送信されません。ただし、ステージの開始・クリア・レベルなどの利用記録は、1-9の利用統計としてGoogleに送信されます。本ゲームをアンインストールするか、<strong>［アプリ情報 → ストレージ → データを削除］</strong> を行うと一緒に削除されます。クラウド保存を使う場合は、1-2のとおり、ユーザーご本人のPlay ゲームズの保存領域にもコピーが保存されます。</p>
+<h3>1-8. 取り扱わない情報</h3>
+<p>本ゲームは次の情報を取得しません。</p>
+<ul>
+<li>氏名（本名）、電話番号、住所、生年月日、マイナンバーなどの公的な識別番号</li>
+<li>連絡先、写真、正確な位置情報（GPS）、カメラ、マイク</li>
+<li>要配慮個人情報</li>
+</ul>
+<p>本ゲームが求める端末の権限は <strong>インターネット接続・ネットワーク状態の確認・Google Play 決済・広告IDと広告の効果測定（Android 広告サービス）</strong> と、広告SDKが使うバックグラウンド処理の権限のみで、いずれもユーザーの許可が不要な通常の権限です。</p>
+<h3>1-9. アプリの利用統計とエラーの記録（Google Firebase）</h3>
+<table>
+<thead>
+<tr>
+<th>区分</th>
+<th>項目</th>
+<th>取得の時期・方法</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>自動</td>
+<td>アプリの利用記録（初回起動・起動・利用時間・ステージの開始/クリア/失敗・レベル・チュートリアル・事件の解決・リワード広告の視聴）、端末情報（機種・OS・言語）、国/地域、アプリインスタンスID、広告ID、ユーザーID</td>
+<td>本ゲームの利用時にFirebase アナリティクス（Google アナリティクス）が取得。サービス改善のための統計にのみ使用</td>
+</tr>
+<tr>
+<td>自動</td>
+<td>クラッシュ・エラーの記録（発生箇所・時刻）、端末情報（機種・OS・メモリの状態）、アプリのバージョン、インストールID、ユーザーID、ゲーム画面・エピソード・ステージ番号</td>
+<td>アプリが停止したりエラーが発生したときにFirebase Crashlyticsが取得</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>2. 個人情報の利用目的</h2>
+<p>当社は、次の目的のためにのみ個人情報を取り扱います。目的を変更する場合は事前にお知らせし、必要に応じて同意をいただきます。</p>
+<ol>
+<li><strong>ユーザーの識別とアカウント管理</strong>：ユーザーIDの作成、Googleアカウントの連携・切り替え・ログアウト・アカウント削除</li>
+<li><strong>ゲームの提供</strong>：進行状況の保存と読み込み、別の端末や再インストール後の復元（クラウド保存）、ゲームのイラスト・サウンドのダウンロード</li>
+<li><strong>有料商品の提供</strong>：購入の確認、商品の付与、返金・決済に関するお問い合わせへの対応</li>
+<li><strong>広告の提供</strong>：広告の表示、リワード広告の視聴による報酬の付与、広告の表示頻度の調整、不正利用の防止、（同意した場合）パーソナライズド広告</li>
+<li><strong>お客様サポート</strong>：お問い合わせの確認、不具合の原因調査と回答</li>
+<li><strong>安全なサービス運営</strong>：不正利用や保存データの改ざんの防止、サービスの安定性の確保、法令上の義務の履行</li>
+<li><strong>サービスの改善</strong>：アプリの利用統計（利用頻度・進行状況・やめてしまう地点）の分析、クラッシュ・エラーの原因の分析</li>
+</ol>
+<hr>
+<h2>3. 保管期間</h2>
+<table>
+<thead>
+<tr>
+<th>項目</th>
+<th>保管期間</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>匿名ユーザーID、連携したGoogleアカウントの情報</td>
+<td><strong>アカウント削除まで</strong>（削除のご依頼があれば遅滞なく廃棄）</td>
+</tr>
+<tr>
+<td>端末に保存されたゲームデータ</td>
+<td>ユーザーが本ゲームを削除するか、アプリのデータを消去するまで（当社は保管しません）</td>
+</tr>
+<tr>
+<td>Play ゲームズのクラウド保存データ</td>
+<td>ユーザーがGoogle Play ゲームズで削除するまで（ユーザーご本人のGoogleアカウントに保存）</td>
+</tr>
+<tr>
+<td>お問い合わせの記録</td>
+<td>対応完了後 <strong>3年間</strong>（韓国「電子商取引等における消費者保護に関する法律」：消費者の苦情・紛争処理の記録）</td>
+</tr>
+<tr>
+<td>決済・購入の記録</td>
+<td><strong>5年間</strong>（同法：代金の決済および商品等の供給に関する記録）</td>
+</tr>
+<tr>
+<td>CDNの接続記録</td>
+<td>Google Cloudの標準の保管ポリシーによる（当社が別途アクセスログを有効にしていない場合、当社は保管しません）</td>
+</tr>
+<tr>
+<td>広告関連の情報</td>
+<td>Google AdMobのポリシーによる</td>
+</tr>
+<tr>
+<td>アプリの利用統計（Firebase アナリティクス）</td>
+<td>収集日から <strong>2か月</strong>（ユーザー単位のデータ）</td>
+</tr>
+<tr>
+<td>クラッシュ・エラーの記録（Firebase Crashlytics）</td>
+<td>収集日から <strong>90日</strong></td>
+</tr>
+</tbody></table>
+<p>法令により保管が必要な情報は、その期間中は分けて保管し、その目的以外には利用しません。</p>
+<hr>
+<h2>4. 第三者への提供</h2>
+<p>当社は、ユーザーの個人情報を第三者に <strong>提供したり販売したりしません。</strong></p>
+<p>ただし、次の場合は例外とします。</p>
+<ul>
+<li>ユーザーが事前に同意した場合</li>
+<li>法令に基づく場合、または捜査機関が法令の定める手続きに従って求めた場合</li>
+</ul>
+<hr>
+<h2>5. 取り扱いの委託と外国にある第三者への移転</h2>
+<p>当社は、本ゲームを円滑に提供するため、次のとおり個人情報の取り扱いを委託しています。委託先のサーバーは国外にあるため、本ゲームを起動したり各機能を利用したりする際に、個人情報が <strong>ネットワークを通じて国外に送信</strong> されます。</p>
+<table>
+<thead>
+<tr>
+<th>委託先</th>
+<th>移転先の国</th>
+<th>委託する業務</th>
+<th>移転する項目</th>
+<th>保管期間</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Google LLC — Firebase Authentication</td>
+<td>米国など、Googleのデータセンターがある国</td>
+<td>ユーザーの識別、Googleアカウントの連携・認証</td>
+<td>ユーザーID、（連携時）Googleアカウントのメールアドレス・名前・プロフィール写真のURL、IPアドレス、端末情報</td>
+<td>アカウント削除まで</td>
+</tr>
+<tr>
+<td>Google LLC — Firebase Crashlytics</td>
+<td>米国など、Googleのデータセンターがある国</td>
+<td>アプリのクラッシュ・エラーの分析（安定性の改善）</td>
+<td>クラッシュ・エラーの記録（発生箇所・時刻）、端末情報（機種・OS・メモリの状態）、アプリのバージョン、インストールID、ユーザーID、ゲーム画面・エピソード・ステージ番号</td>
+<td>収集日から90日</td>
+</tr>
+<tr>
+<td>Google LLC — Firebase アナリティクス（Google アナリティクス）</td>
+<td>米国など、Googleのデータセンターがある国</td>
+<td>アプリ利用統計の分析（サービスの改善）</td>
+<td>アプリの利用記録（初回起動・起動・利用時間・ステージの開始/クリア/失敗・レベル・チュートリアル・事件の解決・リワード広告の視聴）、端末情報（機種・OS・言語）、国/地域、アプリインスタンスID、広告ID、ユーザーID</td>
+<td>収集日から2か月（ユーザー単位のデータ）</td>
+</tr>
+<tr>
+<td>Google LLC — Google Play ゲームサービス</td>
+<td>米国など</td>
+<td>ログイン、クラウド保存</td>
+<td>プレイヤーID、ゲーマー名、ゲームの保存データ</td>
+<td>ユーザーが削除するまで</td>
+</tr>
+<tr>
+<td>Google LLC — Google Cloud Storage</td>
+<td>米国（us-west1、オレゴン）</td>
+<td>ゲームのイラスト・サウンドの配信（CDN）</td>
+<td>IPアドレス、リクエスト日時、端末・アプリ情報</td>
+<td>Google Cloudのポリシーによる</td>
+</tr>
+<tr>
+<td>Google LLC — Google AdMob</td>
+<td>米国など</td>
+<td>広告の表示・測定、リワード広告の報酬の確認</td>
+<td>広告ID、IPアドレス、端末情報、広告の利用記録</td>
+<td>Googleのポリシーによる</td>
+</tr>
+<tr>
+<td>Google LLC — Google Play 決済</td>
+<td>米国など</td>
+<td>アプリ内課金の処理、購入の確認</td>
+<td>注文番号、購入した商品・日時、購入トークン</td>
+<td>関係法令およびGoogleのポリシーによる</td>
+</tr>
+<tr>
+<td>RevenueCat, Inc.（<a href="https://www.revenuecat.com">https://www.revenuecat.com</a>、<a href="mailto:privacy@revenuecat.com">privacy@revenuecat.com</a>）</td>
+<td>米国</td>
+<td>購入レシートのサーバー検証、購入履歴の管理、購入の復元</td>
+<td>ユーザーID、注文番号、購入した商品・日時・価格・通貨、購入トークン、端末・OS・アプリのバージョン、IPアドレス</td>
+<td>決済・購入の記録の保管期間（5年間）。その後削除</td>
+</tr>
+</tbody></table>
+<ul>
+<li><strong>移転の時期と方法</strong>：該当する機能を利用するたびに、ネットワークを通じて送信</li>
+<li><strong>Googleの連絡先</strong>：<a href="https://support.google.com/policies">https://support.google.com/policies</a>（プライバシーに関するお問い合わせ：<a href="https://support.google.com/policies/contact/general_privacy_form">https://support.google.com/policies/contact/general_privacy_form</a>）</li>
+<li><strong>Googleのプライバシーポリシー</strong>：<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li>
+<li><strong>広告パートナーとしてのGoogleのデータの使い方</strong>：<a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a></li>
+</ul>
+<p><strong>外国にある第三者への移転についての情報（日本の個人情報保護法に基づく情報提供）</strong></p>
+<ul>
+<li><strong>移転先の国</strong>：米国（そのほかGoogleのデータセンターがある国を含みます）</li>
+<li><strong>米国の個人情報保護制度</strong>：米国には、連邦全体を対象とする包括的な個人情報保護法はありません。分野別の連邦法と州法（カリフォルニア州消費者プライバシー法など）により保護されています。外国の制度については、個人情報保護委員会のウェブサイト（<a href="https://www.ppc.go.jp/">https://www.ppc.go.jp/</a>）もご参照ください</li>
+<li><strong>委託先の講じる措置</strong>：Google LLCは、国際的なセキュリティ認証（ISO/IEC 27001など）を取得し、個人情報を保護するための措置を講じています。</li>
+</ul>
+<p><strong>国外への移転を望まない場合</strong></p>
+<ul>
+<li>Googleアカウントの連携、Play ゲームズへのログインとクラウド保存は任意の機能です。使わなければ、その情報は移転されません。</li>
+<li>パーソナライズド広告は、6章の方法で拒否できます。</li>
+<li>ただし、ユーザーの識別（匿名ユーザーID）、ゲームリソースのダウンロード、広告の表示は本ゲームの提供に必要な取り扱いです。これらを望まない場合、本ゲームのご利用が難しくなることがあります。</li>
+</ul>
+<p>当社は、委託契約や各委託先の利用規約を通じて、個人情報が安全に取り扱われるよう管理します。委託先が変わる場合は、本ポリシーでお知らせします。</p>
+<hr>
+<h2>6. 広告と広告ID</h2>
+<p>本ゲームは無料で遊べます。</p>
+<ul>
+<li>一部の機能（ハートの回復、決定的ヒント、カードの追加など）で <strong>リワード広告</strong> を表示することがあります。</li>
+<li>一部の画面で <strong>インタースティシャル広告</strong> を表示することがあります。</li>
+</ul>
+<p>広告はGoogle AdMobが提供しており、広告の表示と効果測定のために広告IDなどを取り扱います。</p>
+<p><strong>パーソナライズド広告を拒否する方法</strong></p>
+<ul>
+<li><strong>Android</strong>：設定 → Google → 広告（またはプライバシー → 広告）→ <strong>広告IDを削除</strong> または <strong>広告のカスタマイズをオフ</strong></li>
+<li>広告IDを削除したり、パーソナライズド広告を拒否したりしても広告は表示されることがありますが、ユーザーの興味・関心に基づく広告は表示されなくなります。</li>
+<li>欧州経済領域（EEA）・英国・スイスなど、法令上同意が必要な地域のユーザーには、ゲーム開始時にGoogleの同意画面でパーソナライズド広告への同意の有無をお尋ねします。選択はあとから設定で変更できます。</li>
+</ul>
+<p><strong>広告削除</strong> の商品を購入すると、インタースティシャル広告とバナー広告は表示されなくなります。ユーザーが自分で選んで視聴するリワード広告は、引き続き利用できます。</p>
+<hr>
+<h2>7. アプリ内課金</h2>
+<p>有料商品は <strong>Google Playの決済システム</strong> を通じて販売します。</p>
+<ul>
+<li>カード番号や口座などの決済情報はGoogleが取り扱い、当社は知ることができません。</li>
+<li>商品の付与と返金への対応のため、当社は注文番号、商品、購入日時、購入トークンのみを確認します。</li>
+<li>購入が改ざんされていないかは、購入管理サービス <strong>RevenueCat</strong> がGoogle Playに直接確認します（サーバーでのレシート検証）。確認を通過した購入にのみ商品を付与します。</li>
+<li><strong>購入の復元</strong>：広告削除など一度だけ購入する商品は、ショップの下、または設定 → ［管理］の <strong>［購入を復元］</strong> から、同じGoogleアカウントで復元できます。一緒に受け取ったゴールドなどの消費型の報酬は、再度付与されません。</li>
+<li>返金はGoogle Playの返金ポリシーに従います。Google Play、または当社へのお問い合わせからご依頼いただけます。</li>
+</ul>
+<hr>
+<h2>8. 個人情報の廃棄</h2>
+<ul>
+<li><strong>手順</strong>：保管期間が終わった情報や、利用目的を達成した情報は遅滞なく廃棄します。法令により保管が必要な情報は分けて保管し、期間が終わったら廃棄します。</li>
+<li><strong>方法</strong>：電子ファイルは復元できない方法で削除し、紙の書類は裁断または焼却します。</li>
+<li><strong>アカウント削除時</strong>：ゲーム内の［アカウント削除］を押すと、Firebaseに保存されているユーザーIDと、連携したGoogleアカウントの情報が完全に削除されます。端末に保存されたゲームデータは、アプリのデータ消去またはアンインストールで削除できます。</li>
+</ul>
+<hr>
+<h2>9. ユーザーの権利と行使の方法</h2>
+<p>ユーザーは、いつでもご自身の個人情報について次のことを求めることができます。</p>
+<ul>
+<li>開示（閲覧）、訂正、削除</li>
+<li>利用の停止</li>
+<li>同意の撤回</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>したいこと</th>
+<th>方法</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>アカウント（ユーザーID・連携したGoogleの情報）を削除する</td>
+<td>ゲーム内の <strong>設定 → ［管理］ → ［アカウント削除］</strong></td>
+</tr>
+<tr>
+<td>Googleアカウントの連携を解除する</td>
+<td><strong>設定 → ［管理］ → ［ログアウト］</strong>（新しいゲストのユーザーIDに切り替わります）</td>
+</tr>
+<tr>
+<td>端末に保存されたゲームデータを削除する</td>
+<td>アンインストール、または端末の <strong>設定 → アプリ → 探偵ソリティア → ストレージ → データを削除</strong></td>
+</tr>
+<tr>
+<td>クラウド保存データを削除する</td>
+<td>Google Play ゲームズのアプリ、またはGoogleアカウントの設定（データとプライバシー → アプリのデータ）から削除</td>
+</tr>
+<tr>
+<td>パーソナライズド広告を拒否する</td>
+<td>6章をご覧ください</td>
+</tr>
+<tr>
+<td>そのほかの開示・訂正・削除・利用停止のご依頼</td>
+<td>11章のメールアドレスまでご連絡ください（ご本人確認のうえ、<strong>10日以内</strong> に対応します）</td>
+</tr>
+</tbody></table>
+<ul>
+<li>アプリを使えない状況でも、メールでアカウントやデータの削除をご依頼いただけます。その際は、ゲームの <strong>ユーザーID</strong>（設定 → ［管理］で確認できます）をあわせてお知らせください。</li>
+<li>法定代理人や委任を受けた代理人を通じて権利を行使することもできます。その場合、委任状など代理権を確認できる資料をお願いすることがあります。</li>
+<li>ほかの法令で保管が定められている情報は、削除を求めることができません。</li>
+</ul>
+<hr>
+<h2>10. 子どもの個人情報</h2>
+<p>本ゲームは、子どもを主な対象としていません。</p>
+<ul>
+<li>当社は、次の年齢未満の子どもの個人情報を、それと知りながら取得することはありません。<ul>
+<li>韓国：14歳未満</li>
+<li>米国：13歳未満</li>
+<li>そのほかの国：その国の法令が定める年齢未満</li>
+</ul>
+</li>
+<li>14歳未満の子どもがGoogleアカウントの連携など個人情報の取り扱いが必要な機能を使うには、保護者（法定代理人）の同意が必要です。</li>
+<li>保護者の同意なく子どもの個人情報を取得したことが分かった場合は、直ちに削除します。保護者の方は、下記の連絡先から開示・削除をご依頼いただけます。</li>
+</ul>
+<hr>
+<h2>11. 個人情報保護責任者とお問い合わせ窓口</h2>
+<p>個人情報の取り扱いに関するお問い合わせ、苦情、被害の救済については、下記までご連絡ください。遅滞なく回答・対応いたします（通常3〜10営業日）。</p>
+<table>
+<thead>
+<tr>
+<th>区分</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>事業者</td>
+<td>마이브（マイブ）（サービス名：22FAM Studio）</td>
+</tr>
+<tr>
+<td>所在地</td>
+<td>[住所]</td>
+</tr>
+<tr>
+<td>代表者</td>
+<td>[氏名]</td>
+</tr>
+<tr>
+<td>個人情報保護責任者</td>
+<td>[氏名] / [役職]</td>
+</tr>
+<tr>
+<td>メールアドレス</td>
+<td><a href="mailto:dong2kids@gmail.com">dong2kids@gmail.com</a></td>
+</tr>
+<tr>
+<td>ゲーム内</td>
+<td>設定 → ［お問い合わせ］</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>12. 韓国の救済機関</h2>
+<p>個人情報の侵害に関する相談や紛争の解決が必要な場合は、次の韓国の機関にお問い合わせいただけます。</p>
+<ul>
+<li>個人情報紛争調停委員会：1833-6972（韓国内）・<a href="https://www.kopico.go.kr">https://www.kopico.go.kr</a></li>
+<li>個人情報侵害申告センター（韓国インターネット振興院）：118（韓国内）・<a href="https://privacy.kisa.or.kr">https://privacy.kisa.or.kr</a></li>
+<li>大検察庁 サイバー捜査課：1301（韓国内）・<a href="https://www.spo.go.kr">https://www.spo.go.kr</a></li>
+<li>警察庁 サイバー捜査局：182（韓国内）・<a href="https://ecrm.police.go.kr">https://ecrm.police.go.kr</a></li>
+</ul>
+<p>日本にお住まいの方は、個人情報保護委員会の「個人情報保護法相談ダイヤル」（03-6457-9849）にもご相談いただけます。</p>
+<hr>
+<h2>13. 安全管理措置</h2>
+<p>当社は、個人情報を安全に取り扱うため、次の措置を講じています。</p>
+<ul>
+<li><strong>必要最小限の取得</strong>：本ゲームの利用に必要な情報のみを取り扱い、氏名や連絡先などはお尋ねしません。</li>
+<li><strong>通信の暗号化</strong>：認証、クラウド保存、リソースのダウンロード、決済、広告の通信は、暗号化された接続（HTTPS/TLS）で行います。</li>
+<li><strong>アクセスの制限</strong>：Firebaseなどの管理画面にアクセスできる者を最小限にし、2段階認証を使用しています。</li>
+<li><strong>保存データの保護</strong>：端末のゲームの保存ファイルは、ほかのアプリから見えないアプリ専用の領域に保存し、改ざんの有無を検査します。</li>
+<li><strong>信頼できる委託先の利用</strong>：国際的なセキュリティ認証を取得したGoogleのサービスを利用しています。</li>
+</ul>
+<hr>
+<h2>14. Cookieなどの自動取得の仕組み</h2>
+<ul>
+<li>本ゲームは、ウェブのCookieを使用しません。</li>
+<li>ゲームの進行状況と設定は、端末のアプリ専用の保存領域に保存します（1-7参照）。</li>
+<li>広告SDKは広告IDを使用します。拒否の方法は6章をご覧ください。</li>
+<li>アプリの利用統計（Firebase アナリティクス）は、アプリインスタンスIDと広告IDを使用します。広告IDの削除・リセットの方法は6章をご覧ください。</li>
+</ul>
+<hr>
+<h2>15. 国・地域別の追加情報</h2>
+<p><strong>欧州経済領域（EEA）・英国のユーザー</strong></p>
+<ul>
+<li><strong>取り扱いの法的根拠</strong>：契約の履行（本ゲームの提供、購入した商品の付与）、正当な利益（セキュリティ、不正利用の防止、サービスの改善）、同意（パーソナライズド広告）、法的義務（決済記録の保管）</li>
+<li><strong>ユーザーの権利</strong>：アクセス、訂正、消去、取り扱いの制限、データポータビリティ、異議申し立て、同意の撤回。居住国の監督機関に苦情を申し立てることもできます。</li>
+<li><strong>EEA域外への移転</strong>：米国などEEA域外への移転は、Googleが採用している標準契約条項（SCC）など、適法な移転の仕組みに基づきます。</li>
+</ul>
+<p><strong>米国カリフォルニア州など米国の各州のユーザー</strong></p>
+<ul>
+<li>当社は個人情報を <strong>販売せず</strong>、金銭的な対価を得て共有することもありません。パーソナライズド広告のための取り扱いは、6章の方法で拒否できます。</li>
+<li>ユーザーには、取得された個人情報の種類と内容を知る権利、削除・訂正を求める権利があります。権利を行使したことを理由に差別されることはありません。</li>
+<li>ご依頼は11章のメールアドレスまでお送りください。</li>
+</ul>
+<hr>
+<h2>16. 本ポリシーの変更</h2>
+<p>本ポリシーは、法令や当社の方針、本ゲームの機能の変更にあわせて改定することがあります。</p>
+<ul>
+<li>内容を変更する場合は、施行の <strong>7日前</strong> から、このページとゲーム内のお知らせでお知らせします。</li>
+<li>取得する項目や利用目的、第三者への提供など、ユーザーの権利に関わる重要な変更がある場合は、<strong>30日前</strong> にお知らせし、必要に応じて改めて同意をいただきます。</li>
+</ul>
+<hr>
+<ul>
+<li>公表日：2026年11月4日</li>
+<li>施行日：2026年11月4日</li>
+<li>変更内容：アプリの利用統計（Firebase アナリティクス）・エラーの記録（Firebase Crashlytics）を追加（1-9・2・3・5・14章）</li>
+<li>以前の版：2026年10月21日施行</li>
+</ul>
+<p>本ポリシーの日本語版と韓国語版の内容に相違がある場合は、韓国語版が優先されます。</p>
+
+</main></body></html>
