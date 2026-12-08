@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Detective Solitaire: Mystery — free TriPeaks solitaire with 300 mystery cases</title>
+<meta name="description" content="Clear TriPeaks solitaire hands, collect clues and catch the culprit. 300+ murder mystery cases. Free on Google Play.">
+<meta property="og:title" content="Detective Solitaire: Mystery">
+<meta property="og:description" content="Solitaire meets mystery. Clear hands, collect clues, catch the culprit in 300+ cases.">
+<meta property="og:image" content="https://22famstudio.github.io/detective-solitaire/img/shot2.jpg">
+<link rel="icon" href="img/app-icon.png">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#1e2530;color:#f6efe2;font:17px/1.55 -apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:720px;margin:0 auto;padding:28px 18px 56px;text-align:center}
+.icon{width:96px;height:96px;border-radius:22px;box-shadow:0 6px 20px #0006}
+h1{font-size:30px;line-height:1.2;margin:14px 0 6px}.tag{font-size:19px;color:#f2c75c;margin:0 0 20px}
+.cta{display:inline-block;background:#f2c75c;color:#1e2530;font-weight:700;font-size:20px;text-decoration:none;padding:15px 30px;border-radius:999px;box-shadow:0 4px 14px #0007}
+.cta:active{transform:translateY(1px)}.free{font-size:14px;color:#c9bfae;margin:8px 0 26px}
+.shots{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;margin:0 -18px;padding-left:18px;padding-right:18px}
+.shots img{height:420px;border-radius:12px;scroll-snap-align:center;flex:none}
+ul{text-align:left;max-width:520px;margin:26px auto;padding-left:22px}li{margin:8px 0}
+footer{font-size:13px;color:#9f978a;margin-top:34px}footer a{color:#c9bfae}
+</style></head>
+<body><main>
+<img class="icon" src="img/app-icon.png" alt="Detective Solitaire app icon">
+<h1>Detective Solitaire: Mystery</h1>
+<p class="tag">Solitaire meets murder mystery.</p>
+<a class="cta" id="play" href="https://play.google.com/store/apps/details?id=com.twotwofam.mystery&amp;referrer=utm_source%3Dlanding%26utm_medium%3Ddirect">Get it on Google Play</a>
+<p class="free">Free · Android</p>
+
+<div class="shots">
+<img src="img/shot2.jpg" alt="Roam the world and solve mystery cases" loading="lazy">
+<img src="img/shot1.jpg" alt="TriPeaks solitaire board" loading="lazy">
+<img src="img/shot4.jpg" alt="Clear stages and collect clues" loading="lazy">
+<img src="img/shot6.jpg" alt="Corner the culprit with the logic grid" loading="lazy">
+<img src="img/shot8.jpg" alt="Over 300 episodes" loading="lazy">
+</div>
+
+<ul>
+<li><b>Play TriPeaks solitaire</b> — tap a card one higher or one lower.</li>
+<li><b>Every cleared stage gives you a clue</b> to the case.</li>
+<li><b>Six suspects, one culprit</b> — use the logic grid and name who did it.</li>
+<li><b>300+ cases</b> set in cities around the world.</li>
+</ul>
+
+<a class="cta" href="#" onclick="location.href=document.getElementById('play').href;return false">Start your first case</a>
+
+<footer>
+<p>Made by 22FAM, a one-person studio. The game's art and story were made with AI tools and checked by hand.</p>
+<p><a href="privacy/en.html">Privacy Policy</a> · <a href="terms/en.html">Terms</a> · <a href="delete-account/">Delete account</a></p>
+</footer>
+</main>
+<script>
+// Pass this page's utm_source / utm_medium on to the Play Store link so installs are counted per ad or post.
+(function(){
+  var q=new URLSearchParams(location.search);
+  var s=(q.get('utm_source')||'landing').replace(/[^a-z0-9_-]/gi,'');
+  var m=(q.get('utm_medium')||'direct').replace(/[^a-z0-9_-]/gi,'');
+  document.getElementById('play').href='https://play.google.com/store/apps/details?id=com.twotwofam.mystery&referrer='+encodeURIComponent('utm_source='+s+'&utm_medium='+m);
+})();
+</script>
+</body></html>
